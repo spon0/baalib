@@ -1,0 +1,14 @@
+# Copy to profiles/<prototype>.toml, then run:  python -m baalib match <prototype>
+# Use the words agencies would use, not product names. 6-10 concepts works well.
+name = "Prototype name"
+summary = "One sentence on what it does."
+
+[[concept]]
+name = "the core idea"
+weight = 3              # 3 = the heart of it, 1 = supporting
+terms = ["phrase one", "phrase two", "ACRONYM"]
+
+[[concept]]
+name = "a supporting capability"
+weight = 1
+terms = ["another phrase"]

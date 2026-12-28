@@ -1,0 +1,55 @@
+# What the Geospatial Virtual Testbed offers, as weighted concepts.
+# A concept counts once however many of its terms appear. Terms are word-stemmed
+# ("simulation" also finds "simulations"); multi-word terms must appear as a phrase.
+name = "Geospatial Virtual Testbed (GVT)"
+summary = "Geospatial digital-engineering testbed: a physics and rendering engine on a global 3D terrain model, with user-supplied data connectors, models and agents."
+
+[[concept]]
+name = "virtual testbed"
+weight = 3
+terms = ["virtual testbed", "virtual test bed", "simulation testbed", "digital testbed", "virtual environment", "synthetic environment", "virtual representation", "virtual proving ground", "virtual world"]
+
+[[concept]]
+name = "digital twin / digital engineering"
+weight = 3
+terms = ["digital twin", "digital engineering", "digital model", "digital replica"]
+
+[[concept]]
+name = "geospatial data"
+weight = 3
+terms = ["geospatial", "GEOINT", "geographic information system", "GIS", "spatiotemporal", "spatio-temporal", "geodetic"]
+
+[[concept]]
+name = "terrain and 3D modeling"
+weight = 2.5
+terms = ["terrain", "3D model", "three-dimensional model", "elevation model", "digital elevation", "bathymetry", "topographic", "photogrammetry", "point cloud", "3D Tiles", "OpenUSD"]
+
+[[concept]]
+name = "modeling and simulation"
+weight = 2
+terms = ["modeling and simulation", "physics-based model", "physics-based simulation", "multi-physics", "simulation environment", "simulation framework", "live virtual constructive", "wargaming", "agent-based model"]
+
+[[concept]]
+name = "multi-source data fusion"
+weight = 2
+terms = ["data fusion", "sensor fusion", "multi-source data", "multi-modal data", "multi-sensor", "multi-INT", "data integration", "heterogeneous data"]
+
+[[concept]]
+name = "game engine / 3D visualization"
+weight = 1.5
+terms = ["game engine", "Unreal Engine", "Omniverse", "3D visualization", "immersive", "augmented reality", "virtual reality", "photorealistic"]
+
+[[concept]]
+name = "machine learning"
+weight = 1
+terms = ["machine learning", "artificial intelligence", "deep learning", "foundation model", "synthetic data", "synthetic training data"]
+
+[[concept]]
+name = "remote sensing and environment"
+weight = 1
+terms = ["remote sensing", "satellite imagery", "weather", "hydrologic", "hydrology", "environmental model", "landscape", "watershed"]
+
+[[concept]]
+name = "decision support"
+weight = 1
+terms = ["decision support", "decision aid", "course of action", "mission planning", "situational awareness", "what-if"]
