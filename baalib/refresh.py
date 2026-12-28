@@ -91,5 +91,9 @@ def run(con, log=print) -> dict:
         if norm(number) in merged:
             merged[norm(number)].update(kind=kind, why="manual override")
     result = store(con, list(merged.values()), today)
-    result["catalog"] = write_catalog(con)
+    try:
+        result["catalog"] = write_catalog(con)
+    except PermissionError:  # open in Excel; the database is already updated, so carry on
+        result["catalog"] = con.execute("SELECT count(*) FROM opps WHERE kind!='MENTION'").fetchone()[0]
+        log(f"WARNING {CATALOG.name} is open in another program, so that file was not updated")
     return result
